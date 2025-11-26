@@ -1,0 +1,34 @@
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input {
+    width: 600px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+button {
+    margin-top: 10px;
+    width: 150px;
+    padding: 10px;
+    border-radius: 23px;
+    border: none;
+    background-color: bisque;
+    margin-bottom: 10px;
+}
+button:hover {
+    background-color: rgb(255, 193, 117);
+}
+table, th, td {
+    border:1px solid black;
+    width: 630px;
+}
+h2 {
+    font-size: 1.5rem;
+}
+p {
+    margin: 0px;
+    color: red;
+}
